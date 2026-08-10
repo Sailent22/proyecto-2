@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- ======================================
+                    CONFIGURACIÓN
+    ======================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>PORTAFOLIO | PIXSAI</title>
+
+
+    <!-- ======================================
+                    BOOTSTRAP
+    ======================================= -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+
+    <!-- ======================================
+                GOOGLE FONTS
+    ======================================= -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Erica+One&display=swap"
+        rel="stylesheet">
+
+
+    <!-- ======================================
+                    CSS
+    ======================================= -->
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+
+<!-- =========================================
+        CONTENEDOR PRINCIPAL
+========================================== -->
+
+<div class="container-fluid">
+
+    <div class="row gx-4 gy-4">
+
+
+        <!--==================================
+            MENÚ IZQUIERDO
+            3 COLUMNAS
+        ===================================-->
+
+        <aside class="col-lg-3 col-md-3 col-sm-12">
+
+            <div class="panel panel-izquierdo">
+
+    <!--====================================
+                LOGO
+    =====================================-->
+
+    <div class="logo">
+
+        <h1>MENÚ</h1>
+
+    </div>
+
+
+    <!--====================================
+            MENÚ PRINCIPAL
+    =====================================-->
+
+    <nav class="menu">
+
+        <button id="btnInvestigacion"
+                class="menu-btn">
+
+            INVESTIGACIÓN
+
+        </button>
+
+
+        <button id="btnCreacionPersonaje"
+            class="menu-btn">
+
+            CREACIÓN DE PERSONAJE
+
+        </button>
+
+
+        <button id="btnConceptoGrafico"
+        class="menu-btn">
+
+            CONCEPTO GRÁFICO
+
+</button>
+
+
+        <button id="btnIdea"
+                class="menu-btn">
+
+            IDEA
+
+        </button>
+
+
+        <button id="btnSketch"
+                class="menu-btn">
+
+            SKETCH
+
+        </button>
+
+
+        <button id="btnWireframe"
+                class="menu-btn">
+
+            WIREFRAME
+
+        </button>
+
+
+        <button id="btnMockups"
+                class="menu-btn">
+
+            MOCKUPS
+
+        </button>
+
+
+        <button id="btnPrototipo"
+                class="menu-btn">
+
+            PROTOTIPO
+
+        </button>
+
+
+    </nav>
+
+</div>
+        </aside>
+
+
+
+        <!--==================================
+            CONTENIDO
+            6 COLUMNAS
+        ===================================-->
+
+        <main class="col-lg-6 col-md-6 col-sm-12">
+
+            <div class="panel panel-centro">
+
+    <!--====================================
+                TÍTULO
+    =====================================-->
+
+    <header class="visor-header">
+
+        <h2 id="tituloContenido">
+
+            BIENVENIDO
+
+        </h2>
+
+        <p id="subtituloContenido">
+
+            Selecciona una sección del menú para visualizar su contenido.
+
+        </p>
+
+    </header>
+
+
+
+    <!--====================================
+            CONTENEDOR MULTIMEDIA
+    =====================================-->
+
+    <section class="visor">
+
+
+
+        <!--=========== MENSAJE INICIAL ===========-->
+
+        <div id="pantallaInicio" class="pantalla-inicio">
+
+            <h3>PORTAFOLIO MULTIMEDIA</h3>
+
+            <p>
+
+                Selecciona un elemento del menú izquierdo.
+
+            </p>
+
+        </div>
+
+
+
+        <!--=========== PDF ===========-->
+
+        <iframe
+
+            id="visorPDF"
+
+            src=""
+
+            title="Visor PDF">
+
+        </iframe>
+
+        <img
+        id="visorImagen"
+        src=""
+        alt="Contenido del portafolio">
+
+
+
+    </section>
+
+</div>
+
+        </main>
+
+
+
+        <!--==================================
+            PANEL DERECHO
+            3 COLUMNAS
+        ===================================-->
+
+        <aside class="col-lg-3 col-md-3 col-sm-12">
+
+            <div class="panel panel-derecho">
+
+    <!--====================================
+                TÍTULO
+    =====================================-->
+
+    <h2 class="titulo-fases">
+
+        FASES
+
+    </h2>
+
+
+    <!--====================================
+                BOTONES
+    =====================================-->
+
+    <button id="fase1" class="fase-btn">
+
+        1. RECOLECCIÓN DE INFORMACIO0N
+
+    </button>
+
+    <button id="fase2" class="fase-btn">
+
+        2. EXPLORACIÓN VISUAL
+
+    </button>
+
+    <button id="fase3" class="fase-btn">
+
+        3. CONCEPTO GRAFICO
+
+    </button>
+
+    <button id="fase4" class="fase-btn">
+
+        4. IDEA
+
+    </button>
+
+    <button id="fase5" class="fase-btn">
+
+        5. POSTPRODUCCION
+
+    </button>
+
+    <button id="fase6" class="fase-btn">
+
+        6. PRODUCCION
+
+    </button>
+
+
+
+</div>
+
+        </aside>
+
+
+    </div>
+
+</div>
+<!--==========================================
+            PIXSAI ENGINE
+===========================================-->
+
+<div id="pixsai">
+
+    <img id="pixsai-img"
+    src="documentos/imagenes/MASCOTA1.svg"
+    alt="Pixsai">
+
+    <div id="pixsai-glow"></div>
+
+    <div id="pixsai-bubble"></div>
+
+</div>
+
+<!--==========================================
+            POPUP GLOBAL
+===========================================-->
+
+<div id="popupFase" class="popup-fase">
+
+    <button id="cerrarPopup" class="cerrar-popup">
+
+        ✕
+
+    </button>
+
+    <h3 id="tituloPopup">
+
+        TÍTULO
+
+    </h3>
+
+    <p id="textoPopup">
+
+        Aquí aparecerá la información.
+
+    </p>
+
+</div>
+
+<!--==================================
+            JAVASCRIPT
+===================================-->
+
+<script src="js/script.js"></script>
+
+<script src="js/pixsai.js"></script>
+
+
+
+<!--==================================
+            BOOTSTRAP JS
+===================================-->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
